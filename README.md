@@ -12,3 +12,5 @@ From the lean directory, run `python verify.py` with Lean 4.36.0. The file Ulyan
 To build the article with Typst 0.15.1, run `typst compile --ignore-system-fonts article.typ Ulyanov_counterexamples.pdf`.
 
 OpenAI’s Codex assisted in finding the counterexamples, developing the proofs, drafting the manuscript and writing the Lean formalisation.
+
+[Zenodo preprint and Lean archive](https://doi.org/10.5281/zenodo.25232883) · DOI 10.5281/zenodo.25232883
